@@ -1,6 +1,4 @@
-# Archivos de configuración sensible
 .env
-config.php
 
 # Logs y archivos temporales
 storage/*.log
