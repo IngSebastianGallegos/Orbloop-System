@@ -1,3 +1,4 @@
+# Archivos de configuraciÃ³n sensible
 .env
 
 # Logs y archivos temporales
@@ -20,3 +21,6 @@ node_modules/
 .idea/
 *.sublime-project
 *.sublime-workspace
+
+# Configuración interna
+setup-config/
