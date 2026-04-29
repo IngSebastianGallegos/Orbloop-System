@@ -1,0 +1,24 @@
+# Archivos de configuración sensible
+.env
+config.php
+
+# Logs y archivos temporales
+storage/*.log
+storage/cache/*
+storage/temp/*
+
+# Archivos del sistema operativo
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# Carpetas de dependencias (si las hubiera)
+vendor/
+node_modules/
+
+# Archivos de IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace

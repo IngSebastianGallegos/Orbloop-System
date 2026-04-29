@@ -1,0 +1,93 @@
+{
+    "color_system": {
+        "strategy": "Analogous Tech (azul → índigo) para representar flujo, automatización y recurrencia.",
+        "tokens": {
+            "primary": "#1D4ED8",
+            "primary_hover": "#1E40AF",
+            "secondary": "#2563EB",
+            "accent": "#4F46E5",
+            "background": "#FFFFFF",
+            "surface": "#F9FAFB",
+            "border": "#E5E7EB",
+            "text_primary": "#0B0B0B",
+            "text_secondary": "#6B7280",
+            "success": "#16A34A",
+            "warning": "#F59E0B",
+            "error": "#DC2626"
+        },
+        "usage": {
+            "primary": {
+                "applies_to": [
+                    "Botones principales (CTA)",
+                    "Links activos",
+                    "Elementos seleccionados",
+                    "Acciones clave del sistema"
+                ],
+                "rules": "Debe ser el color dominante en interacción. No saturar toda la interfaz."
+            },
+            "secondary": {
+                "applies_to": [
+                    "Botones secundarios",
+                    "Estados hover",
+                    "Inputs enfocados",
+                    "Componentes interactivos secundarios"
+                ],
+                "rules": "Refuerza interacción sin competir con el primary."
+            },
+            "accent": {
+                "applies_to": [
+                    "Indicadores especiales",
+                    "Badges",
+                    "Highlight de métricas",
+                    "Elementos de fidelización (puntos, recompensas)"
+                ],
+                "rules": "Uso limitado para destacar valor o información importante."
+            },
+            "background": {
+                "applies_to": [
+                    "Fondo general de la app"
+                ],
+                "rules": "Siempre limpio para mantener estética SaaS premium."
+            },
+            "surface": {
+                "applies_to": [
+                    "Cards",
+                    "Modales",
+                    "Paneles",
+                    "Tablas"
+                ],
+                "rules": "Separación visual suave sin usar sombras excesivas."
+            },
+            "border": {
+                "applies_to": [
+                    "Inputs",
+                    "Cards",
+                    "Divisiones UI"
+                ],
+                "rules": "Usar líneas sutiles para estructura, no protagonismo."
+            },
+            "text": {
+                "primary": "Contenido principal, títulos, datos importantes",
+                "secondary": "Labels, descripciones, metadata"
+            },
+            "status_colors": {
+                "success": "Confirmaciones, citas completadas, recompensas activadas",
+                "warning": "Pendientes, recordatorios, acciones incompletas",
+                "error": "Errores de sistema, validaciones, fallos"
+            }
+        },
+        "interaction_rules": {
+            "hover": "Oscurecer ligeramente el primary o secondary",
+            "active": "Mayor contraste visual (scale o darken)",
+            "disabled": "Reducir opacidad y eliminar contraste",
+            "focus": "Outline con secondary (#2563EB)"
+        },
+        "consistency_rules": [
+            "El logo siempre debe ser negro (#0B0B0B)",
+            "No usar más de 2 colores activos simultáneamente en una misma vista",
+            "El primary siempre representa acción",
+            "El accent nunca debe usarse como color base",
+            "Mantener consistencia en todo el sistema"
+        ]
+    }
+}

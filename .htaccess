@@ -1,0 +1,34 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /Proyectos/TDP/PYTS/Orbloop/
+
+    # 1. Bloquear acceso a archivos sensibles (.env, .htaccess, logs, etc)
+    RewriteRule ^(\.env|\.htaccess|\.git|composer\.(json|lock)|package(-lock)?\.json)$ - [F,L]
+
+    # 2. Bloquear acceso directo a carpetas de sistema
+    RewriteRule ^(app|config|storage|db|docs|routes|resources|legal|setup-config)($|/) - [F,L]
+
+    # 3. Si la petición es exactamente la raíz, redirigir a public/
+    RewriteRule ^$ public/ [L]
+
+    # 4. Si la petición empieza con assets/, redirigir a public/assets/
+    RewriteRule ^assets/(.*)$ public/assets/$1 [L]
+
+    # 5. Si el archivo o directorio NO existe físicamente en la raíz
+    # redirigir el resto a public/
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
+
+# Bloqueo adicional por seguridad
+Options -Indexes
+<FilesMatch "\.(env|json|log|sh|sql)$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# Permitir acceso a archivos en public/ (manejado por RewriteRules arriba)
+<Files "index.php">
+    Allow from all
+</Files>

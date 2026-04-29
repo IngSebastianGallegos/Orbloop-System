@@ -1,0 +1,48 @@
+{
+    "project_info": {
+        "name": "Orbloop",
+        "version": "1.0.0",
+        "status": "Beta",
+        "license": "Open Source (v1 free)",
+        "description": "SaaS para gestión de citas y lealtad automatizada."
+    },
+    "legal_entities": {
+        "developer": {
+            "name": "CodeCraftSW",
+            "role": "Desarrollador Principal y Autor del Código",
+            "contact": {
+                "email": "soporte@codecraftsw.com",
+                "phone": "6648434770",
+                "website": "https://codecraftsw.com",
+                "social": {
+                    "facebook": "https://facebook.com/codecraftsw",
+                    "instagram": "https://instagram.com/codecraftsw"
+                }
+            }
+        },
+        "distributor": {
+            "name": "ClickTj",
+            "role": "Distribuidor Oficial y Soporte Comercial",
+            "contact": {
+                "email": "ventas@clicktj.com",
+                "phone": "SOLICITAR_TELEFONO_REAL",
+                "website": "https://clicktj.com",
+                "location": "Tijuana, Baja California, México",
+                "social": {
+                    "facebook": "https://facebook.com/clicktjoficial",
+                    "instagram": "https://instagram.com/seo.clicktj"
+                }
+            }
+        }
+    },
+    "project_social": {
+        "facebook": "https://facebook.com/orbloop",
+        "instagram": "https://instagram.com/orbloopsys"
+    },
+    "integration_rules": {
+        "api_namespace": "OrbloopSystem",
+        "cli_command": "orbloop",
+        "package_name": "orbloop-system",
+        "ui_footer_text": "Powered by Orbloop System v1.0.0 | Desarrollado por CodeCraftSW | Distribuido por ClickTj"
+    }
+}
